@@ -24,12 +24,16 @@ public class AdminController {
 
     @Autowired
     AdminService service;
+
     @Autowired
     CustomerService custService;
+
     @Autowired
     PolicyService pservice;
+
     @Autowired
     PaymentService payservice;
+
     @Autowired
     PolicyRepository policyRepository;
 

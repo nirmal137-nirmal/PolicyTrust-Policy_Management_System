@@ -26,6 +26,7 @@ public class AdminUIController {
 
 	@Autowired
 	private RestTemplate restTemplate;
+
 	@Autowired
 	private ObjectMapper objectMapper;
 
